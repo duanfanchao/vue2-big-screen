@@ -1,5 +1,10 @@
 # vue2-station-screen
 
+## node版本
+```
+node版本为14.18.0
+```
+
 ## Project setup
 ```
 yarn install
